@@ -1,3 +1,4 @@
 # Add the libraries your code needs, one per line
  NumPy
 PyMCDM
+numpy  ,  pandas
