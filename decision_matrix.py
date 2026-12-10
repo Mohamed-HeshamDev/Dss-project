@@ -5,7 +5,7 @@ import pandas as pd
 def decision_matrix(scores, weights, integer_only=True):
     # ---------- input checks ----------
     if not isinstance(scores, pd.DataFrame):
-        raise ValueError("scores must be a pandas DataFrame (alternatives x criteria)")
+        raise ValueError("scores must be a (alternatives x criteria)")
     if scores.shape[0] < 2:
         raise ValueError("Need at least 2 alternatives")
     if scores.shape[1] < 1:
